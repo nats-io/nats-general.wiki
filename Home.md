@@ -1,7 +1,8 @@
-# Home
-
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 # Milestones
+
+# NATS Project Roadmap
+
 
 ## Q3 2016
 
