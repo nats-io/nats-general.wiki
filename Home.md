@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 
-# NATS.io - Roadmap
+# NATS.IO - Roadmap
 
 This document describes the current status and the upcoming milestones of the NATS.io project.
 
