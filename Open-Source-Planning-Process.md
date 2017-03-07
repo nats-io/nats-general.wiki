@@ -6,7 +6,7 @@ Maintainers lead the project. Their duties include proposing the [Roadmap](https
 
 
 ### Open Roadmap
-The [Compose Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) is publicly exposed. While Maintainers propose the Roadmap, it gets discussed and refined in [Sprint Meetings](https://github.com/docker/compose/wiki/Sprint-Meetings).
+The [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) is publicly exposed. While Maintainers propose the Roadmap, it gets discussed and refined in [Sprint Meetings](https://github.com/docker/compose/wiki/Sprint-Meetings).
 
 ### Contributing to the Roadmap
 Proposals and issues can be opened by anyone: every member of the Community is welcome to participate in the discussion by providing feedback and/or offering counter-proposals. See [CONTRIBUTING.md](https://github.com/nats-io/roadmap/blob/master/CONTRIBUTING.md).
