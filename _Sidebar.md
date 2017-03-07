@@ -2,7 +2,7 @@
 * [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md)
 * [Project Pages](https://github.com/nats-io/roadmap/wiki)
   * [gnatsd 1.0.0](https://github.com/nats-io/gnatsd/wiki/1.7.0-Milestone-Project-Page)
-  * [nats-streaming-server 1.6.0](https://github.com/nats-io/nats-streaming-server/wiki/0.4.0-Milestone-Project-Page)
+  * [nats-streaming-server 0.4.0](https://github.com/nats-io/nats-streaming-server/wiki/0.4.0-Milestone-Project-Page)
 
 
 #### Process
