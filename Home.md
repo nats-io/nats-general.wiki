@@ -1,41 +1,15 @@
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 
-# NATS.IO - Roadmap
+## NATS Project Planning
 
-This document describes the current status and the upcoming milestones of the NATS.io project.
+The **NATS Project** uses an [Open-Source Planning Process](https://github.com/nats-io/roadmap/wiki/Open-Source-Planning-Process) to define the [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/nats-io/roadmap/milestones).
 
-*Updated: Thu, 01 Sep 2016 20:09:04 GMT*
+We use a [Waffle board](https://www.waffle.io/nats-io/roadmap) to keep track of specific things we are working on and planning to work on. If you're looking for things to work on, stuff in the backlog is a great place to start.
 
-## NATS
+Project Pages define the goals of each Milestone and identify current progress.
 
-#### Milestone Summary
+| Project Page | Target Date  | Current Sprint |  Platform Version |
+|--------------|-------------|----------------|----------------|
+| [`gnatsd` 1.0.0](https://github.com/nats-io/gnatsd/wiki/1.0.0-Milestone-Project-Page) | 05/01/2017 |  |  NATS 1.0.0 |
 
-| Status | Milestone | Goals | ETA |
-| :---: | :--- | :---: | :---: |
-| 🚀 | **[gnatsd-1.0.0](#gnatsd-1.0.0)** | 0 / 8 | Thu Oct 27 2016 |
-
-#### gnatsd-1.0.0
-
-> 
-
-🚀 &nbsp;**OPEN** &nbsp;&nbsp;📉 &nbsp;&nbsp;**0 / 8** goals completed **(0%)** &nbsp;&nbsp;📅 &nbsp;&nbsp;**Thu Oct 27 2016**
-
-| Status | Goal | Labels | Repository |
-| :---: | :--- | --- | --- |
-| ❌ | [Namespace isolation by account](https://github.com/nats-io/gnatsd/issues/348) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Support org or account grouping of resources](https://github.com/nats-io/gnatsd/issues/347) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Rate limiting](https://github.com/nats-io/gnatsd/issues/346) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Integrate Promethus ](https://github.com/nats-io/gnatsd/issues/345) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Auto-unsubscribe should be atomic with SUB operation](https://github.com/nats-io/gnatsd/issues/344) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Client pruning/rebalancing](https://github.com/nats-io/gnatsd/issues/343) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Associate user with connection in /connz](https://github.com/nats-io/gnatsd/issues/342) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-| ❌ | [Hot configuration reload](https://github.com/nats-io/gnatsd/issues/338) | | <a href=https://github.com/nats-io/gnatsd>nats-io/gnatsd</a> |
-
-
-## NATS Streaming
-
-#### Milestone Summary
-
-| Status | Milestone | Goals | ETA |
-| :---: | :--- | :---: | :---: |
 
