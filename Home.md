@@ -10,6 +10,7 @@ Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
-| [`gnatsd` 1.0.0](https://github.com/nats-io/gnatsd/wiki/1.0.0-Milestone-Project-Page) | 05/01/2017 |  |  NATS 1.0.0 |
+| [gnatsd 1.0.0](https://github.com/nats-io/gnatsd/wiki/1.0.0-Milestone-Project-Page) | 05/01/2017 |  |  NATS 1.0.0 |
+| [nats-streaming-server 1.0.0](https://github.com/nats-io/nats-streaming-server/wiki/0.6.0-Milestone-Project-Page) | 07/01/2017 |  |  NATS 1.0.0 |
 
 
