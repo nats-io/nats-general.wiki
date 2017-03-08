@@ -1,13 +1,16 @@
 ## Issue and PR labels
 
-To keep track of the state of issues and PRs, we've adopted a set of simple labels. The following are currently in use:
+To keep track of the state of issues and PRs, we use [Waffle](http://waffle.io/nats-io/roadmap) with a simple set of columns/labels. The following are currently in use:
 
 <dl>
-  <dt><a href="https://github.com/nats-io/roadmap/issues?q=is%3Aopen+-label%3AReady+-label%3A%22In+Progress%22+-label%3A%22Pending%22">Backlog</a></dt>
-  <dd>Issues marked with this label are considered not yet ready for implementation. Either they are not triaged or they require further detail to proceed.</dd>
+  <dt><a href="https://github.com/nats-io/roadmap/issues?q=is%3Aopen+-label%3AReady+-label%3A%22In+Progress%22+-label%3A%22Pending%22">Inbox</a></dt>
+  <dd>Issues that are not triaged. This can be considered a pseudo-label, in that if an issue has no label, it hasn't been triaged.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/pending">Pending</a></dt>
   <dd>If an issue requires further clarification or is blocked on an unresolved dependency, this label should be used.</dd>
+
+  <dt><a href="https://github.com/nats-io/roadmap/labels/planned">Planned</a></dt>
+  <dd>Issues marked with this label have been selected for implementation, and are sufficiently well-defined to do so. In Waffle, we order the associated cards in this column in priority order from top to bottom.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/Sprint">Sprint</a></dt>
   <dd>Issues marked with this label are being worked in the current sprint. All required information should be available and design details have been worked out.</dd>
@@ -23,4 +26,4 @@ If an issue or PR is not labeled correctly or you believe it is not in the right
 
 ## Milestones
 
-Issues and PRs should be assigned to relevant milestones. If an issue or PR is assigned a milestone, it should be available by that date. Depending on level of effort, items may be shuffled in or out of milestones. Issues or PRs that don't have a milestone are considered unscheduled. Typically, "In Progress" issues should have a milestone.
+Issues and PRs should be assigned to relevant milestones. If an issue or PR is assigned a milestone, it should be available by that date (if the milestone has one). Depending on level of effort, items may be shuffled in or out of milestones. Issues or PRs that don't have a milestone are considered unscheduled. Typically, "In Progress" issues should have a milestone.
