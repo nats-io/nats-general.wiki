@@ -3,7 +3,7 @@
 To keep track of the state of issues and PRs, we use [Waffle](http://waffle.io/nats-io/roadmap) with a simple set of columns/labels. The following are currently in use:
 
 <dl>
-  <dt><a href="https://github.com/nats-io/roadmap/issues?q=is%3Aopen+-label%3AReady+-label%3A%22In+Progress%22+-label%3A%22Pending%22">Inbox</a></dt>
+  <dt><a href="https://github.com/nats-io/roadmap/issues?q=is%3Aopen+-label%3Aidea+-label%3AReady+-label%3A%22In+Progress%22+-label%3A%22Pending%22">Inbox</a></dt>
   <dd>Issues that are not triaged. This can be considered a pseudo-label, in that if an issue has no label, it hasn't been triaged.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/pending">Pending</a></dt>
