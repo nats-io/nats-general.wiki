@@ -9,6 +9,9 @@ To keep track of the state of issues and PRs, we use [Waffle](http://waffle.io/n
   <dt><a href="https://github.com/nats-io/roadmap/labels/pending">Pending</a></dt>
   <dd>If an issue requires further clarification or is blocked on an unresolved dependency, this label should be used.</dd>
 
+  <dt><a href="https://github.com/nats-io/roadmap/labels/idea">Ideas</a></dt>
+  <dd>Issues we're considering for the future.</dd>
+
   <dt><a href="https://github.com/nats-io/roadmap/labels/planned">Planned</a></dt>
   <dd>Issues marked with this label have been selected for implementation, and are sufficiently well-defined to do so. In Waffle, we order the associated cards in this column in priority order from top to bottom.</dd>
 
