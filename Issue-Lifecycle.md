@@ -3,10 +3,10 @@
 To keep track of the state of issues and PRs, we've adopted a set of simple labels. The following are currently in use:
 
 <dl>
-  <dt><a href="https://github.com/nats-io/roadmap/issues?q=is%3Aopen+-label%3AReady+-label%3A%22In+Progress%22+-label%3A%22Blocked%22">Backlog</a></dt>
-  <dd>Issues marked with this label are considered not yet ready for implementation. Either they are untriaged or require futher detail to proceed.</dd>
+  <dt><a href="https://github.com/nats-io/roadmap/issues?q=is%3Aopen+-label%3AReady+-label%3A%22In+Progress%22+-label%3A%22Pending%22">Backlog</a></dt>
+  <dd>Issues marked with this label are considered not yet ready for implementation. Either they are not triaged or they require further detail to proceed.</dd>
 
-  <dt><a href="https://github.com/nats-io/roadmap/labels/Blocked">Blocked</a></dt>
+  <dt><a href="https://github.com/nats-io/roadmap/labels/pending">Pending</a></dt>
   <dd>If an issue requires further clarification or is blocked on an unresolved dependency, this label should be used.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/Sprint">Sprint</a></dt>
@@ -16,7 +16,7 @@ To keep track of the state of issues and PRs, we've adopted a set of simple labe
   <dd>The issue or PR is being actively worked on by the assignee.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/issues?q=is%3Aclosed">Done</a></dt>
-  <dd>Issues marked with this label are complete. This can be considered a psuedo-label, in that if it is closed, it is considered "Done".</dd>
+  <dd>Issues marked with this label are complete. This can be considered a pseudo-label, in that if it is closed, it is considered "Done".</dd>
 </dl>
 
 If an issue or PR is not labeled correctly or you believe it is not in the right state, please contact a maintainer to fix the problem.
