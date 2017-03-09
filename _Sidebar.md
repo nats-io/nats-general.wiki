@@ -1,5 +1,7 @@
 #### Resources
-* [NATS Roadmap](https://github.com/nats-io/roadmap)
+* [NATS Master Project Plan](https://github.com/nats-io/roadmap/wiki)
+* [NATS Roadmap](https://github.com/nats-io/gnatsd/blob/master/ROADMAP.md)
+* [NATS Streaming Roadmap](https://github.com/nats-io/nats-streaming-server/blob/master/ROADMAP.md)
 * [Project Pages](https://github.com/nats-io/roadmap/wiki)
   * [gnatsd/0.10.0](https://github.com/nats-io/gnatsd/wiki/0.10.0-Milestone-Project-Page)
   * [gnatsd/1.0.0](https://github.com/nats-io/gnatsd/wiki/1.0.0-Milestone-Project-Page)
