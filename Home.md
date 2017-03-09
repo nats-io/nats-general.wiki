@@ -1,8 +1,8 @@
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 
-## NATS Project Planning
+## NATS Master Project Planning
 
-The **NATS Project** uses an [Open-Source Planning Process](https://github.com/nats-io/roadmap/wiki/Open-Source-Planning-Process) to define the [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/nats-io/roadmap/milestones).
+The **NATS Project Family** uses an [Open-Source Planning Process](https://github.com/nats-io/roadmap/wiki/Open-Source-Planning-Process) to define the [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/nats-io/roadmap/milestones).
 
 We use a [Waffle board](https://www.waffle.io/nats-io/roadmap) to keep track of specific things we are working on and planning to work on. If you're looking for things to work on, stuff in the backlog is a great place to start.
 
