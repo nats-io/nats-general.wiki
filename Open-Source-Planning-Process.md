@@ -16,3 +16,7 @@ The [Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) gets de
 
 ### Sprint Meetings
 Major decisions affecting the [Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) are discussed during fortnightly [Sprint Meetings](https://github.com/nats-io/roadmap/wiki/Sprint-Meetings).
+
+### Release Meetings
+
+Major decisions affecting the [Release Plan](https://github.com/nats-io/roadmap/wiki/Project-Plan) are discussed during [Release Meetings](https://github.com/nats-io/roadmap/wiki/Release-Meetings) held every 4-6 weeks.
