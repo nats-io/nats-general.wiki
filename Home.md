@@ -12,6 +12,6 @@ Project Pages define the goals of each Milestone and identify current progress.
 |--------------|-------------|----------------|----------------|
 | [gnatsd/0.10.0](https://github.com/nats-io/gnatsd/wiki/0.10.0-Milestone-Project-Page) | TBD |  |  NATS 0.10.0 |
 | [gnatsd/1.0.0](https://github.com/nats-io/gnatsd/wiki/1.0.0-Milestone-Project-Page) | TBD |  |  NATS 1.0.0 |
-| [nats-streaming-server/1.0.0](https://github.com/nats-io/nats-streaming-server/wiki/0.6.0-Milestone-Project-Page) | 07/01/2017 |  |  TBD |
+| [nats-streaming-server/1.0.0](https://github.com/nats-io/nats-streaming-server/wiki/0.6.0-Milestone-Project-Page) | July 2017 |  |  TBD |
 
 
