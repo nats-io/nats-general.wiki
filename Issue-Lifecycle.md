@@ -38,4 +38,4 @@ If an issue or PR is not labeled correctly or you believe it is not in the right
 
 ## Milestones
 
-Issues and PRs should be assigned to relevant milestones. If an issue or PR is assigned a milestone, it should be available by that date (if the milestone has one). Depending on level of effort, items may be shuffled in or out of milestones. Issues or PRs that don't have a milestone are considered unscheduled. Typically, "In Progress" issues should have a milestone.
+Issues and PRs should be assigned to relevant milestones. If an issue or PR is assigned a milestone, it should be available by that date (if the milestone has one). Depending on level of effort, items may be shuffled in or out of milestones. Issues or PRs that don't have a milestone are considered unscheduled. Typically, "Sprint" and "In Progress" issues should have a milestone.
