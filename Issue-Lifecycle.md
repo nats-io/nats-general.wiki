@@ -15,8 +15,14 @@ To keep track of the state of issues and PRs, we use [Waffle](http://waffle.io/n
   <dt><a href="https://github.com/nats-io/roadmap/labels/planned">Planned</a></dt>
   <dd>Issues marked with this label have been selected for implementation, and are sufficiently well-defined to do so. In Waffle, we order the associated cards in this column in priority order from top to bottom.</dd>
 
-  <dt><a href="https://github.com/nats-io/roadmap/labels/Sprint">Sprint</a></dt>
+  <dt><a href="https://github.com/nats-io/roadmap/labels/Sprint:Design">Sprint:Design</a></dt>
+  <dd>Issues marked with this label are being worked (designed) in the current sprint.</dd>
+
+  <dt><a href="https://github.com/nats-io/roadmap/labels/Sprint:Code">Sprint:Code</a></dt>
   <dd>Issues marked with this label are being worked in the current sprint. All required information should be available and design details have been worked out.</dd>
+
+  <dt><a href="https://github.com/nats-io/roadmap/labels/Sprint:Test">Sprint:Test</a></dt>
+  <dd>Issues marked with this label are code-complete and being tested in the current sprint.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/In%20Progress">In Progress</a></dt>
   <dd>The issue or PR is being actively worked on by the assignee.</dd>
