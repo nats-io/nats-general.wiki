@@ -28,7 +28,7 @@ To keep track of the state of issues and PRs, we use [Waffle](http://waffle.io/n
   <dd>The issue or PR is being actively worked on by the assignee.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/waffle:needs%20review">Needs Review</a></dt>
-  <dd>The PR is awaiting review/approval by the Maintainer(s).</dd>
+  <dd>The PR is awaiting review/approval by the Maintainer(s). This label is automatically assigned when a Pull Request is submitted, and removed once it is merged.</dd>
 
   <dt><a href="https://github.com/nats-io/roadmap/labels/issues?q=is%3Aclosed">Done</a></dt>
   <dd>Issues marked with this label are complete. This can be considered a pseudo-label, in that if it is closed, it is considered "Done".</dd>
