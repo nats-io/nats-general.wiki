@@ -19,4 +19,4 @@ Major decisions affecting the [Roadmap](https://github.com/nats-io/roadmap/blob/
 
 ### Release Meetings
 
-Major decisions affecting the [Release Plan](https://github.com/nats-io/roadmap/wiki/Project-Plan) are discussed during [Release Meetings](https://github.com/nats-io/roadmap/wiki/Release-Meetings) held every 4-6 weeks.
+Major decisions affecting the [Release Plan](https://github.com/nats-io/roadmap/wiki/) are discussed during [Release Meetings](https://github.com/nats-io/roadmap/wiki/Release-Meetings) held every 4-6 weeks.
