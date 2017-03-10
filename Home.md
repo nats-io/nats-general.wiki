@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 
-## NATS Master Project Planning
+## NATS Master Project Plan
 
 The **NATS Project Family** uses an [Open-Source Planning Process](https://github.com/nats-io/roadmap/wiki/Open-Source-Planning-Process) to define the [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/nats-io/roadmap/milestones).
 
